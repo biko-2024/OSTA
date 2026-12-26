@@ -149,7 +149,7 @@ function FooterComponent() {
           <h3 className={`font-semibold mb-3 ${language === 'om' ? 'text-xs' : 'text-sm'}`}>Institution Logins</h3>
           <ul className={`space-y-2 opacity-90 ${language === 'om' ? 'text-xs' : 'text-sm'}`}>
             <li>🎓 <Link href="/login" className={`inline-flex items-center rounded-full px-3 py-1 bg-emerald-100 hover:bg-emerald-200 text-emerald-900 dark:bg-emerald-800 dark:hover:bg-emerald-700 dark:text-emerald-100 transition ${language === 'om' ? 'text-xs' : ''}`}>University Login</Link></li>
-            <li>🛠️ <Link href={{ pathname: "/login", query: { email: "oromiasciencetechnology@gmail.com", password: "qwer1234" } }} className={`inline-flex items-center rounded-full px-3 py-1 bg-emerald-100 hover:bg-emerald-200 text-emerald-900 dark:bg-emerald-800 dark:hover:bg-emerald-700 dark:text-emerald-100 transition ${language === 'om' ? 'text-xs' : ''}`}>Admin Login</Link></li>
+            <li>🛠️ <Link href="/login" className={`inline-flex items-center rounded-full px-3 py-1 bg-emerald-100 hover:bg-emerald-200 text-emerald-900 dark:bg-emerald-800 dark:hover:bg-emerald-700 dark:text-emerald-100 transition ${language === 'om' ? 'text-xs' : ''}`}>Admin Login</Link></li>
           </ul>
           <p className={`mt-2 text-black/60 dark:text-white/60 ${language === 'om' ? 'text-xs' : 'text-xs'}`}>Private access — not for general students.</p>
         </div>

@@ -1,11 +1,19 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import api from "@/lib/api";
 
 export default function AdminApplicationsPage() {
+  return (
+    <Suspense fallback={<main className="mx-auto max-w-7xl px-4 py-8 text-sm text-gray-500">Loading applications...</main>}>
+      <AdminApplicationsContent />
+    </Suspense>
+  );
+}
+
+function AdminApplicationsContent() {
   const searchParams = useSearchParams();
   const status = searchParams.get('status') || 'all';
   const [searchTerm, setSearchTerm] = useState('');
